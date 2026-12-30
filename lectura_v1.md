@@ -17,4 +17,4 @@ It having seemed to the Ambassador, Don Sancho de Padilla, and to me **that it d
 1. «Señoria»: el signo que hace «ño» se parece mucho al de la «z». Lo pide el sentido.
 2. El número 75 es una persona con servidores propios. «Rey de Francia» es **inferido**: Centurión servía a Francia, y los números de palabras van en orden alfabético (64 officio, 75 …, 83 tierra, 87 Vuestra Magestad).
 3. El signo escrito vale «tri» («sertrimos»); parece un descuido por «vi».
-4. El signo «.N.» anula el anterior. Sale tres veces aquí y tres en la carta de diciembre.
+4. El signo «.N.» anula el anterior. Sale tres veces aquí y cuatro en la carta de diciembre (dos en cada página).
