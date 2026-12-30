@@ -1,0 +1,18 @@
+# AGS, EST,LEG,1401,106 (PARES 3551445): Doria a Felipe II, Génova, 10-12-1571. Copia v1 de la primera página, 2026-12-30, un lector (Claude), en el visor.
+# Misma notación que analisis/protocolo_transcripcion_v1.md, con estos signos más: up (u con rabo de p), n (sola), Mp (M con rabo de p), z+ (z con cruz), Eb (ε redonda sin travesaño), G (8 con rabo), oT' (o con T y rasgo).
+# «=» separa los signos del descifrado de la época, escrito en la cabecera de la misma página por otra mano. {…}: palabras en claro.
+# La clave v1 ya estaba cerrada (commit 5754525) cuando se vio esta carta; quien copia la conoce.
+1.01 {Algunas vezes oy dezir al Principe mi S. que} 7* 42 17* 14; o- 7* 8. T 16 = de franceses se puede fiar
+1.02 {poco, o nada, y ansi me lo ha pareçido en lo que} zp; 11. n+ 6* 13 18; 16. V = Julio centurio
+1.03 13 {me ha venido} 70 .N. B up n* 6* 16 7* 17; 14, 16 18* {Pero si} Q 11 11* 17 = n á offrecer ce les
+1.04 7. E* 11, np* 16 7; .N. 7, 7 7* 11' 15' 11* 10* 16* 17 14' 13 7. 7' {bien entende} = dize la verdad de lo que le he respondido
+1.05 {ran que} 18' 7, 17 11, 17 6' 17, 17 7* 11 12; 13 7' zp; 13 18, 17 13' 10, 13 7* = todas las cosas del mundo juntas no han de
+1.06 12' np* 16 zp; 12, 17 h 13. 13 9; 13 10' 12 f* B 15* 10, 9, 11' 15* 13' 7* np* = mover jamas á ningun hombre á que haga lo que no deve
+1.07 15, 13 18' 12, 17 T 11' 17 15* Q 17 18. 12, 13 11, 10' 13 Mp T {en lo que} = quanto mas a los que estiman la honrra
+1.08 {es razon y que} 14' 16 10* 16* 13 6. T 7* 14, 7 16* 17 X 14' 16 {inclina} = por herencia de padres y por
+1.09 {çion particular} X 14' 16 z+ 13 8. 13. 18, 17 12* 16 6* 7* 17 15* 10, 13 = y por infinitas mercedes que han
+1.10 16* 6* np. 7' {tienen} n+ Eb* 9, 6. V 13 7* 17* 16 8. o- 11* 17 X T G. 7* 6. 7' = recebido obligacion de ser fieles y agradecido
+1.11 17 {como} 11' 17' X X 17* 16* X' {siempre} X 13' 14; o- 7' 13* 9, 16 7* 13' = s lo soy y sere yo y no puedo negar de no
+1.12 {haverme} 12, 16, np. P B 7' 15* -o 13 41 T X, 13 10* L' Q 17 18, 11. np. = maravillado que en francia ayan hecho esta livi
+1.13 B 13 7, 7. {Pero yo} h M_ o- 9; 16' T 87 15* 17. 13' {fuera} 14' 16 13' 6, = andad asseguro a vuestramagestad que si no por no ca
+1.14 n+ 17, 16 o- 17 6, 13 7, 11' o- 13 Q 17 18, 83 15* o- 11 15* 12* S, oT' 11, o- = usar escandalo en esta tierra que el que me traxo la e

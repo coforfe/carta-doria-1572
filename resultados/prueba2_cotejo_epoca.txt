@@ -1,0 +1,47 @@
+signos: 252; con valor en la tabla v1: 207 (82%); con valor en la v2: 251
+parecido con el texto de la época, tabla v1 (cerrada antes): 0.784
+barajadas: media 0.224, máximo 0.502
+parecido, tabla v2 (usa ese mismo texto; no es prueba): 0.960
+
+1.01 v1 0.55  v2 1.00
+   signos  de franceses se pu e de fi a r
+   época   defrancesessepuedefiar
+1.02 v1 0.77  v2 1.00
+   signos  iu li o ce n tu ri o
+   época   iuliocenturio
+1.03 v1 0.44  v2 0.52
+   signos  n · a o fre ce r de su pa r te e l le s
+   época   naoffrecerceles
+1.04 v1 0.85  v2 0.97
+   signos  di ze la ve r · da d de lo quo le he re s po n di do
+   época   dizelauerdaddeloqueleherespondido
+1.05 v1 0.94  v2 1.00
+   signos  to da s la s co sa s de l mu n do iu n ta s no ha n de
+   época   todaslascosasdelmundoiuntasnohande
+1.06 v1 0.88  v2 0.98
+   signos  mo ve r iu ma s a ni n gu n ho m bre a que ha ga lo que no de ve
+   época   moueriamasaningunhombreaquehagaloquenodeue
+1.07 v1 0.90  v2 1.00
+   signos  qua n to ma s a lo s que e s ti ma n la ho n rr a
+   época   quantomasalosqueestimanlahonrra
+1.08 v1 0.96  v2 1.00
+   signos  po r he re n ci a de pa d re s y po r
+   época   porherenciadepadresipor
+1.09 v1 0.93  v2 1.00
+   signos  y po r i n fi ni ta s me r ce de s que ha n
+   época   iporinfinitasmercedesquehan
+1.10 v1 0.75  v2 0.93
+   signos  re ce vi do o ble ga ci o n de se r fi e le s y a gri de ci do
+   época   recebidoobligaciondeserfielesiagradecido
+1.11 v1 0.80  v2 1.00
+   signos  s lo so y y se re yo y no pu e do ne ga r de no
+   época   slosoiisereioinopuedonegardeno
+1.12 v1 0.60  v2 1.00
+   signos  ma ra vi ll a do que e n francia a ya n he cho e s ta li vi
+   época   marauilladoqueenfranciaaianhechoestaliui
+1.13 v1 0.88  v2 0.98
+   signos  a n da di a ss e gu ro a vuestra magestad que si no po r no ca
+   época   andadasseguroauuestramagestadquesinopornoca
+1.14 v1 0.60  v2 0.98
+   signos  o sa r e s ca n da lo e n e s ta tierra que e l que me tra xo la e
+   época   usarescandaloenestatierraqueelquemetraxolae
