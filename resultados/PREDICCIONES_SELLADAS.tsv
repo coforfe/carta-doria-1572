@@ -1,0 +1,3 @@
+prueba	archivo	sha256	fecha	sellado
+1	resultados/prueba1_clave_prediccion.json	e031742bf32bf93ba9b8835821c37c1388b6514cf6ab7f7f0f92da4f90b0cbbb	2026-12-30T13:26:20+01:00	commit local propio, antes de comprobar
+1	resultados/prueba1_clave_al_registrar.py.txt	96d05d9601e668ceac377b0e481405e53bccfd7a820c64e358a14732d8bdd45a	2026-12-30T13:26:20+01:00	commit local propio, antes de comprobar

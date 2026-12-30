@@ -1,0 +1,30 @@
+{
+ "prueba": 1,
+ "semilla": 20410001,
+ "reserva": [
+  "1.01",
+  "1.03",
+  "1.04",
+  "1.05",
+  "1.06",
+  "1.07",
+  "1.11",
+  "1.12",
+  "1.13",
+  "2.01"
+ ],
+ "letras_aprox": 283,
+ "trozos": 42,
+ "negativo": {
+  "media": -3.962,
+  "p95": -3.474,
+  "maximo": -3.135
+ },
+ "positivo": {
+  "p05": -2.743,
+  "media": -2.485
+ },
+ "umbral": -3.135,
+ "prediccion": "La nota de la tabla v1 en la reserva supera el umbral (el mayor entre la mejor barajada y el punto medio de los dos controles).",
+ "la_refuta": "Una nota igual o menor que el umbral."
+}
