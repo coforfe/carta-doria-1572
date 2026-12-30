@@ -89,7 +89,7 @@ alphabetical order and that the mark gave the vowel. With that rule the table wa
 
 ![Five signs from the letter: 12 with a stroke below, mu; L with a stroke above, cho; 16 with a dot above, re; 6 with a dot below, ca; 18 with a stroke above, to](docs/img/syllables.svg)
 
-*«Mucho recato» (great caution), line 1.06 of the [copy](transcripcion/copia_v2.txt). Our own drawing: the shapes are schematic.*
+*«Mucho recato» (great caution), line 1.06 of the [copy](transcripcion/copia_v3.txt). Our own drawing: the shapes are schematic.*
 
 **The numbers are the consonant**
 
@@ -150,6 +150,12 @@ It is [counted sign by sign](resultados/lectura_v3_por_silabas.txt).
 <!-- /clave -->
 
 ## Recent changes and conclusions
+
+### One doubt fewer in the copy: «los» · 30 December 2026
+
+- On Cyphersolver ([notice 5458](https://github.com/dbourdeau/cyphersolver/issues/5458)) Dan Bourdeau asked us to look at four places again. In «los» the stroke above the 11 is clear: the doubt goes, in a new copy.
+- The other three stay as they were: «demostrándole», doubtful; «Señoría» and «servimos», with a sign that does not give what the sense requires.
+- Counted in whole words, 111 of the 116 in cipher come out with no doubt (95.7 %). The other two missing are «platicar» and the 75. The reading does not change.
 
 ### The letter is read with a key drawn from itself · 30 December 2026
 

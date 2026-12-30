@@ -21,6 +21,7 @@ Después encontramos otra carta de Doria, de tres semanas antes, con la misma ci
 
 - Un solo lector, un modelo de Claude, en el visor de PARES. Reglas: [`protocolo_transcripcion_v1.md`](analisis/protocolo_transcripcion_v1.md).
 - La copia v1 se hizo sin ninguna clave y no se ha tocado. La v2 cambia dos signos, vistos otra vez a cinco aumentos, y lo dice en su cabecera.
+  La v3 quita una duda, la del 11 de «los» (1.03), vista hasta catorce aumentos tras la revisión de Cyphersolver (aviso 5458). Quien miró ya conocía la lectura.
 - 295 signos. Seis son tres errores y sus tres avisos de anulación; quedan 289 con texto.
 
 ## Pruebas
@@ -71,6 +72,8 @@ La refutaría una nota igual o menor.
 | Dudosos (75, ño, vi) | 3 | 1,0 % |
 
 Recuento: `analisis/lectura_por_silabas.py`, `resultados/lectura_v3_por_silabas.txt`.
+
+**Por palabras:** la revisión de Cyphersolver contó 110 de 116 sin duda (94,8 %). Con «los» aclarada son 111 (95,7 %). Los cinco huecos son «Señoría», «servimos», «demostrándole», «platicar» (la q sale una vez) y el 75.
 
 ## Comprobaciones de fuera
 

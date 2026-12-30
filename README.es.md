@@ -86,7 +86,7 @@ En esos renglones se vio que los números eran consonantes en orden alfabético 
 
 ![Cinco signos de la carta: 12 con trazo debajo, mu; L con trazo encima, cho; 16 con punto encima, re; 6 con punto debajo, ca; 18 con trazo encima, to](docs/img/silabas.svg)
 
-*«Mucho recato», renglón 1.06 de la [copia](transcripcion/copia_v2.txt). Dibujo propio: las formas son esquemáticas.*
+*«Mucho recato», renglón 1.06 de la [copia](transcripcion/copia_v3.txt). Dibujo propio: las formas son esquemáticas.*
 
 **Los números son la consonante**
 
@@ -147,6 +147,12 @@ Está [contado signo a signo](resultados/lectura_v3_por_silabas.txt).
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### Una duda menos en la copia: «los» · 30 de diciembre de 2026
+
+- Dan Bourdeau pidió en Cyphersolver ([aviso 5458](https://github.com/dbourdeau/cyphersolver/issues/5458)) mirar otra vez cuatro sitios. En «los» la raya sobre el 11 es clara: la duda se quita, en una copia nueva.
+- Los otros tres siguen igual: «demostrándole», dudosa; «Señoría» y «servimos», con un signo que no da lo que pide el sentido.
+- Contadas palabras enteras, 111 de las 116 en cifra salen sin duda (95,7 %). Las otras dos que faltan son «platicar» y el 75. La lectura no cambia.
 
 ### La carta se lee con una clave sacada de ella misma · 30 de diciembre de 2026
 

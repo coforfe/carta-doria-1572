@@ -6,7 +6,7 @@ ROOT = Path(sys.argv[1]).resolve(); sys.path.insert(0, str(ROOT / "analisis")); 
 import tabla_v1 as V1, tabla_v2 as V2, tabla_v3 as V3
 SENTIDO = re.compile(r"64|M\+|q[.*,';_]?")
 out, n = [], dict(total=0, anulados=0, v1=0, epoca=0, sentido=0, dudosos=0)
-for l in (ROOT / "transcripcion/copia_v2.txt").read_text(encoding="utf-8").splitlines():
+for l in (ROOT / "transcripcion/copia_v3.txt").read_text(encoding="utf-8").splitlines():
     if l[0] == "#": continue
     fila = []
     for tr in re.split(r"(\{.*?\})", l[5:]):
