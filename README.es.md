@@ -10,7 +10,7 @@
 >   carta de Doria.
 > - No hemos encontrado ninguna lectura anterior publicada, pero el dorso dice «descifrada»: en 1572 ya la leyeron, y no hemos encontrado ese texto
 >   ([límites](#límites)).
-> - **Falta** que lo revise una persona experta.
+> - Aviso en Cyphersolver: [5458](https://github.com/dbourdeau/cyphersolver/issues/5458). **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
 

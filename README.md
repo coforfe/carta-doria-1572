@@ -10,7 +10,7 @@
 >   letter by Doria.
 > - We have found no earlier published reading, but the back says «descifrada» (deciphered): it was read in 1572, and we have not found that text
 >   ([limits](#limits)).
-> - **Still needed:** review by an expert.
+> - Notice on Cyphersolver: [5458](https://github.com/dbourdeau/cyphersolver/issues/5458). **Still needed:** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Tests](#all-tests-in-order) · [Limits](#limits) · [Reproduce it](#how-to-reproduce-it)
 
