@@ -1,0 +1,16 @@
+# AGS, EST,LEG,1401,106 (PARES 3551445): Doria a Felipe II, Génova, 10-12-1571. Copia v1 de la segunda página (imagen 2), 2026-12-30, un lector (Claude), en el visor.
+# Misma notación que la primera página. «=» separa los signos del descifrado de la época, escrito en la cabecera de la primera página.
+# La tabla v2 ya estaba cerrada (commit 5053c44) cuando se copió esta página; quien copia conoce la tabla y el descifrado.
+# 2.01: el segundo signo tiene la forma del 5 de «15», con punto debajo. 2.05: en «S,?» la raya que tacha la página cruza el signo; parece un 8, y se toma por S. Encima de «M_» hay un punto que puede ser mancha. 2.10: junto a «oT,» hay otro rasgo, a la derecha.
+2.01 12 5, oT, 7, {aunque} o- 17 r. 12' o- 16 12, 13' 7* 12. 12, 7 16* X 18. o- = embaxada es primo hermano de mi madre y tie
+2.02 13* T 15. 12; L' 17 14, 16. o- 13 18* 17 17* T Mp o- 14* 13 18. Q 16, 7* = ne aqui muchos parientes se arrepentiera de
+2.03 10, np* 16 Q 13 S, 7' -o 13 12. 6, 17, {De todo esto} 7. 11; Q 9' 15* 13 18, T = aver entrado en mi casa di luego quenta a
+2.04 11 39 7* 87 X 17. X' Q 17 18; np. o- 16, r* np* 13. 7' {delo que despues} = l embaxador de vuestra magestad y si yo estuviera prevenido
+2.05 12* 10, 7. L' o- 11 39 15* o- 17 18* 50 S,? X, 6' 12. M_ zp n+ 13* 17 7* = me ha dicho el embaxador que este hombre traya comissiones de
+2.06 70 .N. 17; 17 h 12' 17 {para} S, 18, 16 B 15. T 11 9; 13, 17 6' 17, 17 10; = sus amos tratar aqui algunas cosas hu
+2.07 np. o- 16, 11' n+ X 7* .N. 7' 6' 13 12, 17 14, 6. o- 13 6. B X r' 6; 16, = vieralo oydo con mas paciencia y procura
+2.08 16, 7* 17, np* 16 {particularmente} T 11' 15* np* 13. h {Pero} B 9' 16, = ra de saber a lo que venia agora
+2.09 13' 11' 14' 7 16* 10, E* 16 {porque} 17* 9 np, 16 7, 16, 7* 12. {aunque} = no lo podre hazer se guardaria de mi
+2.10 13' 14' 16 Q M_ n+ 7* oT, 16* 7* 10, E* 16 11* 12. 16, 16 T 11, 17 12, 13' 17 = no por esso dexare de hazerlo mirar a las manos
+2.11 X T np. 17, 16* T 11 39 7* 11' 15* o- 13 18* 13 7. o- 16* X T 87 17* = y avisare al embaxador de lo que entendiere y a vuestra magestad se
+2.12 16 np. 16* {siempre y le dare la quenta que soy obligado} = rvire

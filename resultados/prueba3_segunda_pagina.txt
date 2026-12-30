@@ -1,0 +1,42 @@
+signos: 223; sin valor en la tabla v2: 9 (39, 5,, 50, 70, r', r*, r.)
+parecido con el texto de la época, tabla v1 (cerrada antes de ver esta carta): 0.740
+parecido, tabla v2 (cerrada antes de copiar esta página): 0.882
+v2 barajada: media 0.221, máximo 0.480; p = 0.0010
+parecido, tabla v3 (usa ese mismo texto; no es prueba): 0.986
+
+2.01
+   v2      m <5,> xa da e s <r.> mo e r ma no de mi ma d re y ti e
+   época   embaxadaesprimohermanodemimadreitie
+2.02
+   v2      ne a qui mu cho s pa ri e n te s se a rr e pe n ti e ra de
+   época   neaquimuchosparientessearrepentierade
+2.03
+   v2      ha ve r e n tra do e n mi ca sa di lu e go que n ta a
+   época   auerentradoenmicasadiluegoquentaa
+2.04
+   v2      l <39> de vuestra magestad y si yo e s tu vi e ra <r*> ve ni do
+   época   lembaxadordeuuestramagestadisiioestuuierapreuenido
+2.05
+   v2      me ha di cho e l <39> que e s te <50> tra ya co mi ss i o ne s de
+   época   mehadichoelembaxadorqueestehombretraiacomissionesde
+2.06
+   v2      · su s a mo s tra ta r a qui a l gu na s co sa s hu
+   época   susamostrataraquialgunascosashu
+2.07
+   v2      vi e ra lo o y · do co n ma s pa ci e n ci a y <r'> cu ra
+   época   uieralooidoconmaspacienciaiprocura
+2.08
+   v2      ra de sa ve r a lo que ve ni a a go ra
+   época   radesaberaloqueueniaagora
+2.09
+   v2      no lo po d re ha ze r se g va r da ra de mi
+   época   nolopodrehazerseguardariademi
+2.10
+   v2      no po r e ss o de xa re de ha ze r le mi ra r a la s ma no s
+   época   noporessodexaredehazerlomiraralasmanos
+2.11
+   v2      y a vi sa re a l <39> de lo que e n te n di e re y a vuestra magestad se
+   época   iauisarealembaxadordeloqueentendiereiauuestramagestadse
+2.12
+   v2      r vi re
+   época   ruire
